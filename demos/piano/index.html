@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entraînement Piano</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Entraînement Piano</h1>
+  <button id="themeButton">Mode Sombre</button>
+  <div id="modeTitle">Mode: Note</div>
+  <div id="note">🎹</div>
+  <div class="controls">
+    <label>
+      <input type="radio" name="noteType" value="natural" checked> Naturelles
+    </label>
+    <label>
+      <input type="radio" name="noteType" value="sharp"> Dièses
+    </label>
+    <label>
+      <input type="radio" name="noteType" value="flat"> Bémols
+    </label>
+    <label>
+      <input type="radio" name="noteType" value="all"> Tout
+    </label>
+  </div>
+  <div class="notation-control">
+    <label>
+      <input type="checkbox" id="shortNotation"> Notation courte des accords
+    </label>
+    <label>
+      <input type="checkbox" id="americanNotation"> Notation américaine (C, D, E)
+    </label>
+  </div>
+  <div class="speed-control">
+    <label for="speed">Vitesse (secondes) :</label>
+    <input type="number" id="speed" min="1" max="10" value="3">
+  </div>
+  <div class="notation-control" id="chordDisplayControl" style="display: none;">
+    <label>
+      <input type="checkbox" id="shortChordDisplay"> Affichage court des accords
+    </label>
+  </div>
+  <button id="modeButton">Basculer en Mode Accord</button>
+  <button id="startButton">Commencer</button>
+
+  <div id="piano"></div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+/* Mode clair par défaut */
+:root {
+    --background-color: #f4f4f4;
+    --text-color: #333;
+    --note-background: #ffffff;
+    --note-border: #007bff;
+    --button-background: #007bff;
+    --button-hover: #0056b3;
+    --piano-white: #fff;
+    --piano-black: #000;
+    --piano-active: #ff4500;
+  }
+  
+  /* Mode sombre */
+  [data-theme="dark"] {
+    --background-color: #333;
+    --text-color: #f4f4f4;
+    --note-background: #444;
+    --note-border: #00bfff;
+    --button-background: #00bfff;
+    --button-hover: #009acd;
+    --piano-white: #555;
+    --piano-black: #222;
+    --piano-active: #ff8c00;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+  }
+  
+  #modeTitle {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 20px 0;
+    color: var(--text-color);
+  }
+  
+  #note {
+    font-size: 5rem;
+    font-weight: bold;
+    color: var(--text-color);
+    background-color: var(--note-background);
+    border: 4px solid var(--note-border);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto;
+    width: fit-content;
+    opacity: 0;
+    transform: scale(0.5);
+    transition: opacity 1s, transform 1s, background-color 0.3s, border-color 0.3s;
+  }
+  
+  #note.visible {
+    opacity: 1;
+    transform: scale(1);
+  }
+  
+  .controls, .notation-control, .speed-control {
+    margin: 20px 0;
+  }
+  
+  .controls label, .notation-control label {
+    margin-right: 15px;
+    font-size: 1.1rem;
+  }
+  
+  .speed-control label {
+    font-size: 1.1rem;
+  }
+  
+  .speed-control input {
+    padding: 5px;
+    font-size: 1rem;
+    width: 50px;
+  }
+  
+  #startButton, #modeButton, #themeButton {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    background-color: var(--button-background);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+    transition: background-color 0.3s;
+  }
+  
+  #startButton:hover, #modeButton:hover, #themeButton:hover {
+    background-color: var(--button-hover);
+  }
+  
+  /* Styles pour les symboles dièse et bémol */
+  .sharp {
+    color: #ff4500; /* Orange pour les dièses */
+  }
+  
+  .flat {
+    color: #1e90ff; /* Bleu pour les bémols */
+  }
+  
+ /* Piano visuel */
+#piano {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+  }
+  
+  .piano-key {
+    position: relative;
+    width: 30px;
+    height: 120px;
+    background-color: var(--piano-white);
+    border: 1px solid var(--text-color);
+    border-radius: 0 0 5px 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+  
+  .piano-key.black {
+    width: 20px;
+    height: 80px;
+    background-color: var(--piano-black);
+    margin: 0 -10px;
+    z-index: 1;
+  }
+  
+  .piano-key.active {
+    background-color: var(--piano-active);
+  }
