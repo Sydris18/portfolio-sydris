@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr" data-theme="aurore">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>J-moins, vos comptes à rebours</title>
+    <meta name="description" content="Comptez les jours jusqu’à vos vacances, votre anniversaire ou Noël, sur un fond animé. Gratuit, sans compte, partageable en un lien." />
+    <meta name="theme-color" content="#070a20" />
+    <link rel="icon" href="/demos/jmoins/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="J-moins, vos comptes à rebours" />
+    <meta property="og:description" content="Comptez les jours jusqu’à vos vacances, votre anniversaire ou Noël, sur un fond animé." />
+    <meta property="og:image" content="/demos/jmoins/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/demos/jmoins/assets/index-_YWdqyy4.js"></script>
+    <link rel="stylesheet" crossorigin href="/demos/jmoins/assets/index-CKHdg__A.css">
+  </head>
+  <body>
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <div class="veil" aria-hidden="true"></div>
+
+    <header class="top">
+      <a class="brand" href="./">J-moins</a>
+      <button type="button" id="new" class="btn ghost">Nouveau compte à rebours</button>
+    </header>
+
+    <main id="stage" class="stage">
+      <!-- nothing yet: an invitation to pick something to wait for -->
+      <section id="empty" class="empty" hidden>
+        <h1 class="title">Qu’est-ce que vous attendez&#8239;?</h1>
+        <p class="lede">Choisissez une date&#8239;: le compte à rebours démarre aussitôt, sur le fond qui va avec.</p>
+        <ul id="presets" class="presets"></ul>
+        <p class="note">Vos comptes à rebours restent dans ce navigateur, sans compte ni inscription.</p>
+      </section>
+
+      <section id="clock" class="clock" hidden>
+        <h1 id="title" class="title"></h1>
+        <div class="count" role="timer" aria-labelledby="spoken">
+          <p id="spoken" class="visually-hidden"></p>
+          <p class="hero" aria-hidden="true"><span id="value" class="value"></span><span id="unit" class="unit"></span></p>
+          <p id="rest" class="rest" aria-hidden="true"></p>
+        </div>
+        <p id="when" class="when"></p>
+        <div id="progress" class="progress" hidden>
+          <div class="track"><div id="progress-fill" class="fill"></div></div>
+          <p id="progress-text"></p>
+        </div>
+        <div class="actions">
+          <button type="button" id="keep" class="btn primary" hidden>Ajouter à mes comptes à rebours</button>
+          <button type="button" id="edit" class="btn ghost">Modifier</button>
+          <button type="button" id="share" class="btn ghost">Partager</button>
+        </div>
+      </section>
+    </main>
+
+    <nav id="shelf" class="shelf" aria-label="Vos comptes à rebours" hidden>
+      <ul id="tickets"></ul>
+    </nav>
+
+    <dialog id="editor" class="editor" aria-labelledby="editor-title">
+      <form id="editor-form" method="dialog" novalidate>
+        <h2 id="editor-title">Nouveau compte à rebours</h2>
+        <label class="field">
+          <span>Quel événement&#8239;?</span>
+          <input id="f-title" name="title" type="text" maxlength="60" autocomplete="off" placeholder="Vacances à Nosy Be" required />
+        </label>
+        <div class="row">
+          <label class="field">
+            <span>Date</span>
+            <input id="f-date" name="date" type="date" required />
+          </label>
+          <label class="field">
+            <span>Heure <small>(facultatif)</small></span>
+            <input id="f-time" name="time" type="time" />
+          </label>
+        </div>
+        <p id="f-error" class="error" role="alert" hidden></p>
+        <label class="check">
+          <input id="f-yearly" name="yearly" type="checkbox" />
+          <span>Revient chaque année <small>(anniversaire, fête)</small></span>
+        </label>
+        <fieldset class="themes">
+          <legend>Fond animé</legend>
+          <div id="f-themes" class="swatches"></div>
+        </fieldset>
+        <div class="editor-actions">
+          <button type="button" id="delete" class="btn danger" hidden>Supprimer</button>
+          <button type="button" id="cancel" class="btn ghost">Annuler</button>
+          <button type="submit" id="save" class="btn primary">Lancer le compte à rebours</button>
+        </div>
+      </form>
+    </dialog>
+
+    <canvas id="confetti" class="confetti" aria-hidden="true"></canvas>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

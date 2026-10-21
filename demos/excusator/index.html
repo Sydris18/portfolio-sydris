@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Excusator — bureau des excuses absurdes</title>
+    <meta name="description" content="Une excuse absurde en un clic pour être en retard, rester chez soi ou annuler. À partager sans modération." />
+    <meta name="theme-color" content="#1c2b4a" />
+    <link rel="icon" href="/demos/excusator/favicon.svg" type="image/svg+xml" />
+
+    <!-- Link previews (WhatsApp, Facebook, X...). Set VITE_SITE_URL at build time for an absolute image URL. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Excusator" />
+    <meta property="og:title" content="Excusator — bureau des excuses absurdes" />
+    <meta property="og:description" content="Retard, flemme, rendez-vous à annuler : une excuse absurde, rédigée et tamponnée. Français, English, Malagasy." />
+    <meta property="og:image" content="/demos/excusator/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/demos/excusator/assets/index-DamKh1ZR.js"></script>
+    <link rel="stylesheet" crossorigin href="/demos/excusator/assets/index-ORZ8jYMJ.css">
+  </head>
+  <body>
+    <!-- ink texture for the rubber stamp -->
+    <svg width="0" height="0" class="defs" aria-hidden="true">
+      <filter id="ink">
+        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" />
+        <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.8 1.4" />
+        <feComposite in="SourceGraphic" operator="in" />
+      </filter>
+    </svg>
+
+    <header class="top">
+      <a class="brand" href="./">
+        <svg class="seal" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" />
+          <circle cx="20" cy="20" r="13.5" />
+          <path d="M14 15.5h12M14 20h12M14 24.5h8" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Excusator</span>
+          <span class="brand-sub" data-i18n="tagline">Bureau des excuses absurdes</span>
+        </span>
+      </a>
+      <nav class="langs" id="langs" aria-label="Langue / Language / Fiteny">
+        <button type="button" data-lang="fr" lang="fr">FR</button>
+        <button type="button" data-lang="en" lang="en">EN</button>
+        <button type="button" data-lang="mg" lang="mg">MG</button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <article class="form" id="form" data-level="2">
+        <header class="form-head">
+          <h1 class="form-title" data-i18n="formTitle">Justificatif d'absence, de retard et de désistement</h1>
+          <p class="form-ref">
+            <span><span data-i18n="number">N°</span> <span class="ref" id="ref">——————</span></span>
+            <time id="date"></time>
+          </p>
+        </header>
+
+        <fieldset class="field">
+          <legend data-i18n="reason">Motif</legend>
+          <div class="boxes" id="categories"></div>
+        </fieldset>
+
+        <fieldset class="field">
+          <legend data-i18n="degree">Degré d'absurdité</legend>
+          <div class="boxes boxes-round" id="levels"></div>
+        </fieldset>
+
+        <section class="field statement" aria-labelledby="statement-title">
+          <h2 id="statement-title" data-i18n="statement">Déclaration</h2>
+          <p class="hand" id="excuse-text" aria-live="polite"></p>
+          <p class="stamp" id="stamp" aria-hidden="true"></p>
+        </section>
+
+        <footer class="form-foot">
+          <span data-i18n="signature">Signature du demandeur</span>
+          <svg class="scribble" viewBox="0 0 160 40" aria-hidden="true"><path d="M4 28c10-18 18-22 22-14s-6 16 2 12 14-22 20-14-2 14 6 10 10-16 16-12 0 12 8 10 14-10 20-8 6 8 14 6 18-6 26-8" /></svg>
+        </footer>
+      </article>
+
+      <button type="button" class="cta" id="generate">Rédiger une excuse</button>
+
+      <div class="actions" id="actions" hidden>
+        <button type="button" class="action" id="copy">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="1.5" /><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3" /></svg>
+          <span data-i18n="copy">Copier</span>
+        </button>
+        <button type="button" class="action" id="share" aria-expanded="false" aria-controls="share-panel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5" /><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" /></svg>
+          <span data-i18n="share">Partager</span>
+        </button>
+        <button type="button" class="action" id="image">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1.5" /><circle cx="9" cy="10" r="2" /><path d="M21 16l-5-5-9 9" /></svg>
+          <span data-i18n="image">Image</span>
+        </button>
+        <button type="button" class="action" id="favorite" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6a1 1 0 0 1 1-1h4.5l2 2H19a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z" /></svg>
+          <span id="favorite-label" data-i18n="favorite">Classer au dossier</span>
+        </button>
+        <button type="button" class="action" id="previous" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14L4 9l5-5" /><path d="M4 9h10a6 6 0 0 1 0 12h-3" /></svg>
+          <span data-i18n="previous">Précédente</span>
+        </button>
+      </div>
+
+      <div class="share-panel" id="share-panel" hidden>
+        <p class="share-title" data-i18n="shareOn">Partager sur</p>
+        <div class="share-links" id="share-links"></div>
+        <button type="button" class="action action-inline" id="copy-link" data-i18n="copyLink">Copier le lien</button>
+      </div>
+
+      <section class="dossier" aria-labelledby="dossier-title">
+        <h2 id="dossier-title" data-i18n="dossier">Mon dossier</h2>
+        <p class="muted" id="no-favorites" data-i18n="emptyDossier">Ton dossier est vide.</p>
+        <ul class="slips" id="favorites"></ul>
+      </section>
+    </main>
+
+    <footer class="foot"><p data-i18n="footer">Excuses 100 % fictives. À utiliser avec modération.</p></footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <noscript><p class="noscript">Excusator a besoin de JavaScript pour rédiger des excuses.</p></noscript>
+  </body>
+</html>
