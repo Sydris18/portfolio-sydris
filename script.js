@@ -1,167 +1,52 @@
 // ===== Données des projets (fr / en) =====
-// demo : adresse de la démo (les démos légères sont servies depuis demos/)
-// repo : nom du dépôt sur GitHub ; le bouton « Code » s'affiche dès que GITHUB_USER est rempli
-const GITHUB_USER = 'Sydris18';
+// sites : liens vers des sites en ligne [nom, adresse] ; le bouton affiche le nom
+// role : rôle sur le projet, affiché après l'année
 const PROJECTS = [
   {
-    year: '2022 – 2026', icon: '🌐', cat: ['wordpress'],
+    year: '2022 – 2026', cat: ['wordpress'],
     tags: ['WordPress', 'PHP', 'CSS', 'JavaScript'],
+    sites: [
+      ['vincententreprise.fr', 'https://www.vincententreprise.fr/'],
+      ['maintenance-gmao.fr', 'https://www.maintenance-gmao.fr/'],
+      ['madinina-web.fr', 'https://madinina-web.fr/'],
+      ['ab-fonderie.fr', 'https://www.ab-fonderie.fr/'],
+    ],
     fr: {
       title: 'Sites WordPress clients', badge: 'CLIENT',
-      desc: "Création, refonte et maintenance de sites vitrines sous WordPress pour des clients d'Allbyweb puis en freelance : restauration, énergie solaire, sites de présentation.",
-      feats: ['Thèmes personnalisés et templates PHP', 'Intégration de maquettes pixel-perfect', 'Mises à jour et maintenance continue'],
+      role: 'Allbyweb',
+      desc: "Sites vitrines WordPress conçus chez Allbyweb pour les clients de l'agence, dont j'assure la maintenance et l'évolution.",
+      feats: ['Mises à jour de WordPress, des thèmes et des extensions', "Corrections et ajustements d'intégration", 'Ajout de pages et de nouveaux contenus'],
     },
     en: {
       title: 'Client WordPress websites', badge: 'CLIENT',
-      desc: 'Building, redesigning and maintaining WordPress showcase sites for Allbyweb clients and then as a freelancer: restaurants, solar energy, company websites.',
-      feats: ['Custom themes and PHP templates', 'Pixel-perfect mockup integration', 'Ongoing updates and maintenance'],
+      role: 'Allbyweb',
+      desc: "WordPress showcase sites built at Allbyweb for the agency's clients, which I maintain and keep improving.",
+      feats: ['WordPress, theme and plugin updates', 'Fixes and front-end adjustments', 'New pages and content'],
     },
   },
   {
-    year: '2025', icon: '🧩', cat: ['wordpress'],
-    tags: ['Gutenberg', 'PHP', 'JavaScript', 'CSS'],
+    year: '2026', cat: ['web'],
+    tags: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'PWA'],
+    sites: [['arizato.fata.plus', 'https://arizato.fata.plus']],
     fr: {
-      title: 'Blocs Gutenberg sur mesure', badge: 'WORDPRESS',
-      desc: "Blocs WordPress personnalisés (liste de partenaires, actualités…) que les clients modifient eux-mêmes depuis l'éditeur, sans toucher au code.",
-      feats: ['block.json, styles éditeur et front', 'Templates PHP réutilisables', 'Contenu éditable par le client'],
+      title: 'Arizato — fret aérien Chine → Madagascar', badge: 'CLIENT',
+      role: 'Designer & intégrateur front-end (Fataplus × Riake)',
+      desc: "Refonte du site et des outils d'Arizato, service de fret aérien de Canton vers Antananarivo (en préproduction).",
+      feats: [
+        'Site bilingue en Next.js : suivi de colis, devis, espace client',
+        "Application d'équipe (PWA) utilisable hors ligne",
+        'Back-office et design system commun',
+      ],
     },
     en: {
-      title: 'Custom Gutenberg blocks', badge: 'WORDPRESS',
-      desc: 'Custom WordPress blocks (partner lists, news…) that clients edit themselves in the editor, without touching any code.',
-      feats: ['block.json, editor and front-end styles', 'Reusable PHP templates', 'Client-editable content'],
-    },
-  },
-  {
-    year: '2025', icon: '🛒', cat: ['wordpress'],
-    tags: ['Shopify', 'Liquid', 'JavaScript', 'CSS'],
-    fr: {
-      title: 'Thème Shopify', badge: 'E-COMMERCE',
-      desc: "Personnalisation d'un thème Shopify et d'un tunnel d'ajout au panier en JavaScript, avec un aide-mémoire Liquid pour aller plus vite.",
-      feats: ['Sections et snippets Liquid', 'Ajout au panier dynamique', 'Mise en page responsive'],
-    },
-    en: {
-      title: 'Shopify theme', badge: 'E-COMMERCE',
-      desc: 'Customizing a Shopify theme and a JavaScript add-to-cart flow, with a Liquid cheat sheet to work faster.',
-      feats: ['Liquid sections and snippets', 'Dynamic add to cart', 'Responsive layout'],
-    },
-  },
-  {
-    year: '2026', icon: '🎹', cat: ['music', 'web'],
-    tags: ['JavaScript', 'Web Audio', 'Web MIDI', 'IndexedDB'],
-    repo: 'accords-piano',
-    fr: {
-      title: 'Accords : méthode de piano', badge: 'MUSIQUE',
-      desc: "Application pour apprendre le piano : l'accord joué est reconnu et expliqué en direct, avec portée, quiz, morceaux, lecture de notes et oreille. Son du Salamander Grand Piano.",
-      feats: ['Clavier MIDI, souris, tactile ou clavier AZERTY', 'Parcours de leçons, XP, badges et révision espacée', 'Import MIDI, enregistrement, métronome et accompagnement'],
-    },
-    en: {
-      title: 'Accords: piano method', badge: 'MUSIC',
-      desc: 'A piano learning app that recognizes and explains the chord you play in real time, with a staff, quizzes, songs, note reading and ear training. Sound from the Salamander Grand Piano.',
-      feats: ['MIDI keyboard, mouse, touch or computer keyboard', 'Lesson path, XP, badges and spaced repetition', 'MIDI import, recording, metronome and backing tracks'],
-    },
-  },
-  {
-    year: '2026', icon: '🤪', cat: ['web'],
-    tags: ['TypeScript', 'Vite', 'Vitest', 'i18n'],
-    demo: 'demos/excusator/', repo: 'excusator',
-    fr: {
-      title: 'Excusator', badge: 'PERSONNEL',
-      desc: "Générateur d'excuses absurdes en français, anglais et malgache. Chaque excuse a une seed dans l'URL : un lien partagé réaffiche exactement la même.",
-      feats: ['Génération par règles, sans serveur', 'Traduction instantanée en 3 langues', '~20 Ko, sans cookie ni traceur'],
-    },
-    en: {
-      title: 'Excusator', badge: 'PERSONAL',
-      desc: 'A generator of absurd excuses in French, English and Malagasy. Each excuse has a seed in the URL, so a shared link shows the exact same one.',
-      feats: ['Rule-based generation, no server', 'Instant translation in 3 languages', '~20 KB, no cookies or trackers'],
-    },
-  },
-  {
-    year: '2026', icon: '⏳', cat: ['web'],
-    tags: ['TypeScript', 'Vite', 'Canvas', 'localStorage'],
-    demo: 'demos/jmoins/', repo: 'jmoins',
-    fr: {
-      title: 'J-moins', badge: 'PERSONNEL',
-      desc: 'Comptes à rebours personnels sur fond animé : vacances, anniversaire, Noël. Partage en un lien et pluie de confettis le jour J.',
-      feats: ['Sauvegarde locale, sans compte', 'Événements annuels récurrents', '~12 Ko de code compressé'],
-    },
-    en: {
-      title: 'J-moins', badge: 'PERSONAL',
-      desc: 'Personal countdowns on an animated background: holidays, birthdays, Christmas. Share them with one link, with confetti on the big day.',
-      feats: ['Saved locally, no account', 'Recurring yearly events', '~12 KB of compressed code'],
-    },
-  },
-  {
-    year: '2026', icon: '📥', cat: ['node'],
-    tags: ['Node.js', 'Express', 'Python', 'yt-dlp'],
-    repo: 'youtube-downloader',
-    fr: {
-      title: 'YouTube Downloader', badge: 'OUTIL',
-      desc: 'Application locale pour télécharger vidéos, playlists et pistes audio YouTube depuis une interface web simple, en version Node.js et en version Python.',
-      feats: ['Multi-liens et playlists complètes', 'MP4, WebM, MP3, M4A, WAV', 'Choix de la qualité audio/vidéo'],
-    },
-    en: {
-      title: 'YouTube Downloader', badge: 'TOOL',
-      desc: 'A local app to download YouTube videos, playlists and audio tracks from a simple web interface, in both a Node.js and a Python version.',
-      feats: ['Multiple links and full playlists', 'MP4, WebM, MP3, M4A, WAV', 'Audio/video quality selection'],
-    },
-  },
-  {
-    year: '2026', icon: '🎼', cat: ['music', 'node'],
-    tags: ['Python', 'MIDI', 'Typer', 'YAML'],
-    repo: 'melodygen',
-    fr: {
-      title: 'melodygen', badge: 'MUSIQUE',
-      desc: 'Générateur de morceaux courts basé sur la théorie musicale, sans IA : accords, mélodie et basse, exportés en MIDI multipiste.',
-      feats: ['8 modes et 5 styles en YAML', '4/4, 3/4, 6/8 et seed reproductible', 'CLI en Python, testé avec pytest'],
-    },
-    en: {
-      title: 'melodygen', badge: 'MUSIC',
-      desc: 'A short-piece generator built on music theory, without AI: chords, melody and bass, exported as multitrack MIDI.',
-      feats: ['8 modes and 5 styles in YAML', '4/4, 3/4, 6/8 and reproducible seed', 'Python CLI, tested with pytest'],
-    },
-  },
-  {
-    year: '2025', icon: '🎵', cat: ['music', 'web'],
-    tags: ['HTML', 'CSS', 'JavaScript', 'Web Audio'],
-    demo: 'demos/piano/', repo: 'piano-interactif',
-    fr: {
-      title: 'Piano interactif', badge: 'MUSIQUE',
-      desc: 'Un piano jouable dans le navigateur, à la souris ou au clavier, construit en trois itérations pour affiner le rendu et le son.',
-      feats: ['Jeu au clavier et à la souris', 'Web Audio API', 'Touches animées en CSS'],
-    },
-    en: {
-      title: 'Interactive piano', badge: 'MUSIC',
-      desc: 'A piano you can play in the browser with the mouse or keyboard, built in three iterations to refine the look and the sound.',
-      feats: ['Keyboard and mouse play', 'Web Audio API', 'CSS-animated keys'],
-    },
-  },
-  {
-    year: '2025', icon: '🎸', cat: ['music', 'node'],
-    tags: ['Python', 'Flask', 'HTML', 'JavaScript'],
-    repo: 'ample-riffer-generator',
-    fr: {
-      title: 'Générateur d’arpèges', badge: 'MUSIQUE',
-      desc: "Générateur de patterns d'arpèges et de riffs pour le plugin de guitare Ample Riffer 4, avec une interface web et un export direct en fichiers .griff.",
-      feats: ['Cascades, montées et descentes', 'Accords et tempos paramétrables', 'Interface web + version standalone'],
-    },
-    en: {
-      title: 'Arpeggio generator', badge: 'MUSIC',
-      desc: 'An arpeggio and riff pattern generator for the Ample Riffer 4 guitar plugin, with a web interface and direct export to .griff files.',
-      feats: ['Cascades, rises and falls', 'Configurable chords and tempos', 'Web interface + standalone version'],
-    },
-  },
-  {
-    year: '2024 – 2025', icon: '⚛️', cat: ['web'],
-    tags: ['React', 'JavaScript', 'CSS'],
-    fr: {
-      title: 'Applications React', badge: 'APPRENTISSAGE',
-      desc: "Série d'applications React pour progresser sur les composants et l'état : application de recettes, suivi des dépenses, console de gestion.",
-      feats: ['Composants et hooks', "Gestion d'état et formulaires", 'Interfaces responsive'],
-    },
-    en: {
-      title: 'React apps', badge: 'LEARNING',
-      desc: 'A series of React apps to practice components and state: a recipe app, an expense tracker, a management console.',
-      feats: ['Components and hooks', 'State management and forms', 'Responsive interfaces'],
+      title: 'Arizato — air freight China → Madagascar', badge: 'CLIENT',
+      role: 'Designer & front-end developer (Fataplus × Riake)',
+      desc: 'Redesign of the website and tools of Arizato, an air freight service from Guangzhou to Antananarivo (in pre-production).',
+      feats: [
+        'Bilingual Next.js site: parcel tracking, quotes, customer area',
+        'Offline-ready team app (PWA)',
+        'Back office and shared design system',
+      ],
     },
   },
 ];
@@ -173,9 +58,11 @@ const CODE = () => [
   ['k', 'const '], ['v', 'developpeur'], ['p', ' = {\n'],
   ['p', '  nom: '], ['s', '"Sydris Mahefa"'], ['p', ',\n'],
   ['p', '  role: '], ['s', t('codeRole')], ['p', ',\n'],
-  ['p', '  experience: '], ['n', '4'], ['p', ', '], ['c', t('codeYears')], ['p', '\n'],
+  ['p', '  experience: '], ['n', '5'], ['p', ', '], ['c', t('codeYears')], ['p', '\n'],
   ['p', '  stack: [\n    '], ['s', '"HTML"'], ['p', ', '], ['s', '"CSS"'], ['p', ', '], ['s', '"JavaScript"'], ['p', ',\n    '],
-  ['s', '"PHP"'], ['p', ', '], ['s', '"WordPress"'], ['p', ', '], ['s', '"IA"'], ['p', '\n  ],\n'],
+  ['s', '"TypeScript"'], ['p', ', '], ['s', '"React"'], ['p', ', '], ['s', '"Next.js"'], ['p', ',\n    '],
+  ['s', '"PHP"'], ['p', ', '], ['s', '"Laravel"'], ['p', ', '], ['s', '"WordPress"'], ['p', ',\n    '],
+  ['s', '"Shopify"'], ['p', ', '], ['s', '"IA"'], ['p', '\n  ],\n'],
   ['p', '  freelance: '], ['k', 'true'], ['p', ',\n};\n\n'],
   ['c', t('codeLaunch')],
 ];
@@ -252,7 +139,7 @@ function onScroll() {
   progress.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
   let current = sections[0].id;
   for (const s of sections) if (s.offsetTop - 120 <= y) current = s.id;
-  if (current === 'formation' || current === 'stack') current = 'competences';
+  if (current === 'formation') current = 'competences';
   $$('a', links).forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + current));
 }
 addEventListener('scroll', onScroll, { passive: true });
@@ -320,23 +207,20 @@ if (matchMedia('(pointer: fine)').matches && !reduced) {
 const grid = $('#projects');
 let filter = 'all';
 const ICON_DEMO = '<svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>';
-const ICON_CODE = '<svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>';
 function projectLinks(p) {
-  const code = GITHUB_USER && p.repo ? `https://github.com/${GITHUB_USER}/${p.repo}` : '';
-  if (!p.demo && !code) return '';
-  return `<div class="p-links">
-      ${p.demo ? `<a class="btn btn-soft btn-sm" href="${p.demo}" target="_blank" rel="noopener">${ICON_DEMO}${t('demo')}</a>` : ''}
-      ${code ? `<a class="btn btn-ghost btn-sm" href="${code}" target="_blank" rel="noopener">${ICON_CODE}${t('code')}</a>` : ''}
-    </div>`;
+  if (!p.sites) return '';
+  const label = p.sites.length > 1 ? `<span class="mono-label">${t('sitesLabel')}</span>` : '';
+  return `<div class="p-links">${label}${p.sites.map(([name, url]) =>
+    `<a class="btn btn-soft btn-sm" href="${url}" target="_blank" rel="noopener">${ICON_DEMO}${name}</a>`).join('')}</div>`;
 }
 function renderProjects() {
   grid.innerHTML = PROJECTS.map(p => {
     const l = p[I18N.lang];
     return `
   <article class="project" data-cat="${p.cat.join(' ')}">
-    <div class="p-top"><span class="p-icon">${p.icon}</span><span class="p-badge">${l.badge}</span></div>
+    <div class="p-top"><span class="p-badge">${l.badge}</span></div>
     <h3>${l.title}</h3>
-    <span class="p-year">${p.year}</span>
+    <span class="p-year">${p.year}${l.role ? ` · ${l.role}` : ''}</span>
     <p>${l.desc}</p>
     <ul class="p-feats">${l.feats.map(f => `<li>${f}</li>`).join('')}</ul>
     <div class="tags">${p.tags.map(tag => `<span>${tag}</span>`).join('')}</div>
@@ -373,10 +257,9 @@ grid.addEventListener('pointermove', e => {
 // ===== Nuage d'icônes 3D (stack) =====
 // Logos Simple Icons : [slug, mono] — "mono" = logo noir, recoloré selon le thème
 const STACK = [
-  ['html5'], ['css'], ['javascript'], ['typescript'], ['php'], ['wordpress'], ['woocommerce'], ['shopify'],
-  ['react'], ['vite'], ['vitest'], ['nodedotjs'], ['express', 1], ['python'], ['flask', 1], ['git'],
-  ['github', 1], ['sass'], ['bootstrap'], ['tailwindcss'], ['jquery'], ['mysql'], ['figma'], ['npm'],
-  ['markdown', 1], ['json', 1],
+  ['html5'], ['css'], ['sass'], ['javascript'], ['typescript'], ['jquery'], ['react'], ['nextdotjs', 1],
+  ['tailwindcss'], ['php'], ['laravel'], ['mysql'], ['wordpress'], ['shopify'], ['nodedotjs'], ['express', 1],
+  ['git'], ['github', 1], ['figma'],
 ];
 const cloud = $('#iconCloud');
 const ctx = cloud.getContext('2d');
