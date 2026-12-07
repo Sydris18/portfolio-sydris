@@ -38,12 +38,12 @@ const EN = {
   // Chiffres
   'stats.years': 'Years of experience',
   'stats.yearsSub': 'Front-end, back-end &amp; CMS',
-  'stats.projects': 'Projects delivered',
-  'stats.projectsSub': 'Client &amp; personal',
+  'stats.projects': 'Websites built or maintained',
+  'stats.projectsSub': 'At an agency and for my clients',
   'stats.langs': 'Languages spoken',
   'stats.langsSub': 'Malagasy, French, English',
-  'stats.responsive': 'Responsive',
-  'stats.responsiveSub': 'Mobile-first, on every screen',
+  'stats.stack': 'CMS &amp; frameworks',
+  'stats.stackSub': 'Laravel, WordPress, Shopify',
 
   // 01 Profil
   'profile.eyebrow': '01 . PROFILE',
