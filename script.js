@@ -164,7 +164,7 @@ const typed = $('#typed');
   j = Math.min(j, word.length);
   typed.textContent = word.slice(0, j);
   let wait = del ? 45 : 95;
-  if (!del && j === word.length) { del = true; wait = 1600; }
+  if (!del && j === word.length) { del = true; wait = i % roles.length === 0 ? 4500 : 1600; }
   else if (del && j === 0) { del = false; i++; wait = 300; }
   else j += del ? -1 : 1;
   setTimeout(() => typeLoop(i, j, del), wait);
