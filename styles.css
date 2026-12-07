@@ -297,9 +297,8 @@ body::before {
 .projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 .refs { margin-top: 28px; padding: 22px 26px; border-radius: var(--radius); background: var(--card); border: 1px solid var(--line); }
 .refs .mono-label { margin: 0 0 12px; }
-.tags a { font: 500 12px var(--mono); padding: 5px 10px; border-radius: 7px; border: 1px solid var(--line-strong); background: var(--bg-2); text-decoration: none; transition: border-color .2s, color .2s; }
-.refs .tags span, .refs .tags a { font-size: 13px; color: var(--text); }
-.refs .tags a:hover { border-color: var(--accent); color: var(--accent); }
+.ref-links { display: flex; flex-wrap: wrap; gap: 10px; }
+.refs .tags { margin-top: 14px; }
 .refs p { margin: 12px 0 0; color: var(--muted); font-size: 14.5px; }
 .project {
   position: relative; display: flex; flex-direction: column; padding: 26px; border-radius: var(--radius);
