@@ -83,10 +83,11 @@ const EN = {
   // 02 Parcours
   'journey.eyebrow': '02 . EXPERIENCE',
   'journey.title': 'Professional <span class="grad">experience</span>',
-  'journey.sub': 'Five years at the Allbyweb agency, alongside projects for my own clients.',
+  'journey.sub': 'Five years of continuous collaboration with the Allbyweb agency, alongside projects for my own clients.',
   'journey.stack': '// TECH STACK',
   'journey.j2Date': 'JAN 2022 – NOV 2026',
   'journey.j2Title': 'Full Stack Developer',
+  'journey.j2Org': 'Contractor for Allbyweb <span>·</span> web agency, France',
   'journey.j2a': 'Turning mockups into responsive websites with HTML, CSS and JavaScript',
   'journey.j2b': 'Custom WordPress themes',
   'journey.j2c': 'Shopify store development and customization (Liquid)',
