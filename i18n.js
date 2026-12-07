@@ -23,7 +23,7 @@ const EN = {
 
   // Hero
   'hero.pill': 'Available for freelance work',
-  'hero.title': 'Hi, I\'m <span class="grad">Sydris&nbsp;Mahefa</span>',
+  'hero.title': 'Hi, I\'m <span class="grad">Sydris Mahefa Solofonirina</span>',
   'hero.role': 'Working as a',
   'hero.lead': 'Passionate full stack web developer, I build modern, fast and responsive websites and web apps. Front end: HTML, CSS, JavaScript, TypeScript, React and Next.js; back end: PHP and Laravel; CMS: WordPress and Shopify. I take my clients from design to launch.',
   'hero.degree': 'Master\'s in Computer Science',
