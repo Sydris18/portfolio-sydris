@@ -62,8 +62,7 @@ const CODE = () => [
   ['p', '  stack: [\n    '], ['s', '"HTML"'], ['p', ', '], ['s', '"CSS"'], ['p', ', '], ['s', '"JavaScript"'], ['p', ',\n    '],
   ['s', '"TypeScript"'], ['p', ', '], ['s', '"React"'], ['p', ', '], ['s', '"Next.js"'], ['p', ',\n    '],
   ['s', '"PHP"'], ['p', ', '], ['s', '"Laravel"'], ['p', ', '], ['s', '"WordPress"'], ['p', ',\n    '],
-  ['s', '"Shopify"'], ['p', ', '], ['s', '"IA"'], ['p', '\n  ],\n'],
-  ['p', '  freelance: '], ['k', 'true'], ['p', ',\n};\n\n'],
+  ['s', '"Shopify"'], ['p', ', '], ['s', '"IA"'], ['p', '\n  ],\n};\n\n'],
   ['c', t('codeLaunch')],
 ];
 

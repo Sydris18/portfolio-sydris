@@ -168,7 +168,7 @@ const EN = {
 const UI = {
   fr: {
     locale: 'fr-FR',
-    roles: ['Full Stack', 'React', 'Laravel', 'WordPress', 'Freelance'],
+    roles: ['Full Stack', 'React', 'Laravel', 'WordPress'],
     codeRole: '"Développeur Web Full Stack"',
     codeYears: '// années',
     codeLaunch: '// Lancement du projet…',
@@ -180,7 +180,7 @@ const UI = {
   },
   en: {
     locale: 'en-GB',
-    roles: ['full stack dev', 'React developer', 'Laravel developer', 'WordPress expert', 'freelancer'],
+    roles: ['full stack dev', 'React developer', 'Laravel developer', 'WordPress expert'],
     codeRole: '"Full Stack Web Developer"',
     codeYears: '// years',
     codeLaunch: '// Starting the project…',
