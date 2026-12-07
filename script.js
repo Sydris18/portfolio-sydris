@@ -257,7 +257,7 @@ grid.addEventListener('pointermove', e => {
 // Logos Simple Icons : [slug, mono] — "mono" = logo noir, recoloré selon le thème
 const STACK = [
   ['html5'], ['css'], ['sass'], ['javascript'], ['typescript'], ['jquery'], ['react'], ['nextdotjs', 1],
-  ['tailwindcss'], ['php'], ['laravel'], ['mysql'], ['wordpress'], ['shopify'], ['nodedotjs'], ['express', 1],
+  ['tailwindcss'], ['php'], ['laravel'], ['mysql'], ['wordpress'], ['shopify'], ['nodedotjs'],
   ['git'], ['github', 1], ['figma'],
 ];
 const cloud = $('#iconCloud');
