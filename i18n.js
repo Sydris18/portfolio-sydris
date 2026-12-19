@@ -158,10 +158,10 @@ const EN = {
   'contact.message': 'Message',
   'contact.messagePh': 'Tell me about your project…',
   'contact.send': 'Send message',
-  'contact.note': 'The message opens in your email app.',
+  'contact.note': 'Your message comes straight to my inbox. I usually reply within 24 hours.',
 
   // Pied de page
-  'footer.text': 'Mahefa Sydris Solofonirina. Designed and built with HTML, CSS &amp; JavaScript.',
+  'footer.text': 'Sydris Mahefa Solofonirina. Designed and built with HTML, CSS &amp; JavaScript.',
   'footer.top': 'Back to top',
 };
 
@@ -178,6 +178,9 @@ const UI = {
     copied: '✓ Email copié',
     required: 'Merci de remplir les champs requis',
     opening: 'Ouverture de votre messagerie…',
+    sending: 'Envoi en cours…',
+    sent: '✓ Message envoyé, merci ! Je vous réponds rapidement.',
+    sendError: "L'envoi a échoué. Écrivez-moi à sydris18@gmail.com",
   },
   en: {
     locale: 'en-GB',
@@ -190,6 +193,9 @@ const UI = {
     copied: '✓ Email copied',
     required: 'Please fill in the required fields',
     opening: 'Opening your email app…',
+    sending: 'Sending…',
+    sent: '✓ Message sent, thank you! I will get back to you soon.',
+    sendError: 'Sending failed. Email me at sydris18@gmail.com',
   },
 };
 

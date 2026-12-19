@@ -392,6 +392,7 @@
           </div>
 
           <form class="contact-form reveal" id="contactForm" novalidate>
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
             <div class="row">
               <label><span data-i18n="contact.name">Nom</span><input name="name" required data-i18n-ph="contact.namePh" placeholder="Votre nom"></label>
               <label>Email<input name="email" type="email" required data-i18n-ph="contact.emailPh" placeholder="vous@exemple.com"></label>
@@ -402,7 +403,7 @@
               <span data-i18n="contact.send">Envoyer le message</span>
               <svg viewBox="0 0 24 24"><path d="M4 12h16m0 0l-6-6m6 6l-6 6"/></svg>
             </button>
-            <p class="form-note" id="formNote" data-i18n="contact.note">Le message s'ouvre dans votre application de messagerie.</p>
+            <p class="form-note" id="formNote" data-i18n="contact.note">Votre message m'arrive directement par email. Je réponds en général sous 24 h.</p>
           </form>
         </div>
       </div>
@@ -411,7 +412,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <p>© <span id="year"></span> <span data-i18n="footer.text">Mahefa Sydris Solofonirina. Conçu et codé avec HTML, CSS &amp; JavaScript.</span></p>
+      <p>© <span id="year"></span> <span data-i18n="footer.text">Sydris Mahefa Solofonirina. Conçu et codé avec HTML, CSS &amp; JavaScript.</span></p>
       <a href="#accueil" class="to-top" data-i18n-aria="footer.top" aria-label="Retour en haut">↑</a>
     </div>
   </footer>

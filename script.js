@@ -422,7 +422,10 @@ $$('.copy').forEach(b => b.addEventListener('click', async e => {
 }));
 
 // ===== Formulaire de contact (ouvre la messagerie) =====
-$('#contactForm').addEventListener('submit', e => {
+// Identifiant du formulaire Formspree (formspree.io/f/XXXX). Vide = ouverture de la messagerie.
+const FORMSPREE_ID = 'mljnwqrz';
+
+$('#contactForm').addEventListener('submit', async e => {
   e.preventDefault();
   const form = e.target;
   let ok = true;
@@ -433,6 +436,27 @@ $('#contactForm').addEventListener('submit', e => {
   });
   if (!ok) { showToast(t('required')); return; }
   const d = Object.fromEntries(new FormData(form));
+  if (d._gotcha) return; // robot
+  if (FORMSPREE_ID) {
+    const btn = $('button[type="submit"]', form);
+    btn.disabled = true;
+    showToast(t('sending'));
+    try {
+      const res = await fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
+        method: 'POST',
+        headers: { Accept: 'application/json' },
+        body: new FormData(form),
+      });
+      if (!res.ok) throw new Error(res.status);
+      form.reset();
+      showToast(t('sent'));
+    } catch {
+      showToast(t('sendError'));
+    } finally {
+      btn.disabled = false;
+    }
+    return;
+  }
   const subject = `${d.subject} (${d.name})`;
   const body = `${d.message}\n\n${d.name}\n${d.email}`;
   location.href = `mailto:sydris18@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
