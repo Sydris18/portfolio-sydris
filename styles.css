@@ -113,7 +113,6 @@ body::before {
 .lang-btn { font: 700 12.5px var(--mono); letter-spacing: .04em; }
 [data-theme="light"] .btn-primary,
 [data-theme="light"] .filters button.active,
-[data-theme="light"] .brand-mark,
 [data-theme="light"] .socials a:hover { color: #fff; }
 
 /* Sélecteur de couleur */
@@ -147,20 +146,11 @@ body::before {
 }
 .nav.scrolled { border-bottom-color: var(--line); }
 .nav-inner { width: min(1180px, 100% - 32px); margin: auto; height: 72px; display: flex; align-items: center; gap: 24px; }
-.brand { display: flex; align-items: center; gap: 12px; font-weight: 700; }
-.brand-mark {
-  width: 40px; height: 40px; border-radius: 11px; display: grid; place-items: center;
-  background: var(--grad); color: #04121a; font-weight: 800; font-size: 15px;
-}
-.brand-text { display: flex; flex-direction: column; line-height: 1.15; }
-.brand-text small { font: 500 10px var(--mono); color: var(--dim); border: 1px solid var(--line-strong); border-radius: 4px; padding: 0 5px; width: fit-content; margin-top: 3px; }
-.nav-links { display: flex; gap: 4px; margin-left: auto; }
+.nav-links { display: flex; gap: 4px; }
 .nav-links a { padding: 8px 14px; border-radius: 9px; font-size: 14.5px; color: var(--muted); transition: .2s; }
 .nav-links a:hover { color: var(--text); }
 .nav-links a.active { color: var(--a1); background: color-mix(in srgb, var(--a1) 12%, transparent); }
 .nav-actions { display: flex; gap: 10px; align-items: center; margin-left: auto; }
-.nav-links + .nav-actions { margin-left: 0; }
-@media (max-width: 900px) { .nav-links + .nav-actions { margin-left: auto; } }
 .burger { display: none; flex-direction: column; gap: 4px; }
 .burger span { width: 18px; height: 2px; background: currentColor; border-radius: 2px; transition: .3s; }
 .burger[aria-expanded="true"] span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
@@ -428,7 +418,6 @@ svg .fill, svg.fill { fill: currentColor; stroke: none; }
   .contact-grid, .edu-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 640px) {
-  .brand-text { display: none; }
   .nav-actions { gap: 8px; }
   .nav-actions .btn-sm { padding: 0; width: 40px; height: 40px; justify-content: center; }
   .nav-actions .btn-sm span { display: none; }
